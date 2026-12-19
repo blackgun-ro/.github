@@ -4,7 +4,7 @@
 
 *Aim to your limits!*
 
-[BlackGun.ro](https://blackgun.ro/) · [Discord](https://blackgun.ro/discord) · [Forum](https://blackgun.ro/forum/)
+[BlackGun.ro](https://blackgun.ro/) · [Discord](https://blackgun.ro/discord) · [Forum](https://blackgun.ro/forum/) · [Facebook](https://www.facebook.com/blackgun.ro)
 
 </div>
 
