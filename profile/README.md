@@ -4,16 +4,14 @@
 
 *Aim to your limits!*
 
-[BlackGun.ro](https://blackgun.ro/) · [Discord](https://blackgun.ro/discord) · [Forum](https://blackgun.ro/forum/) · [Panel SA:MP](https://panel.blackgun.ro/)
+[BlackGun.ro](https://blackgun.ro/) · [Discord](https://blackgun.ro/discord) · [Forum](https://blackgun.ro/forum/)
 
 </div>
 
-## Ne vedem în San Andreas!
+## See you in San Andreas!
 
-Suntem BlackGun Romania, o comunitate românească de gaming. Dacă joci **San Andreas Multiplayer (SA:MP)**, ne găsești pe **`gta.blackgun.ro`**.
+We're BlackGun Romania, a Romanian gaming community. Join us in **San Andreas Multiplayer (SA:MP)** on **`gta.blackgun.ro`**.
 
-- **Vrei să intri în joc?** Adaugă `gta.blackgun.ro` la favorite în clientul SA:MP.
-- **Cauți colegi de joc?** Intră pe [Discord](https://blackgun.ro/discord) și fă cunoștință cu ceilalți jucători.
-- **Ai o idee pentru server?** Deschide o discuție pe [forum](https://blackgun.ro/forum/).
-
-Pe GitHub lucrăm la proiectele comunității, inclusiv la [panelul SA:MP](https://panel.blackgun.ro/).
+- **Ready to play?** Add `gta.blackgun.ro` to your favorites in the SA:MP client.
+- **Looking for people to play with?** Join our [Discord](https://blackgun.ro/discord) and say hello.
+- **Have an idea for the server?** Start a discussion on our [forum](https://blackgun.ro/forum/).
